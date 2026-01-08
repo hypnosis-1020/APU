@@ -1,0 +1,39 @@
+$date
+        2025-May-15 21:16:08
+$end
+$version
+        Vivado v2018.3 (64-bit)
+$end
+$timescale
+        1ps
+$end
+$scope module dut $end
+$var reg 32 " accelerator_i/smartconnect_0_M01_AXI_awaddr [31:0] $end
+$var reg 32 B accelerator_i/smartconnect_0_M01_AXI_araddr [31:0] $end
+$var reg 32 b accelerator_i/smartconnect_0_M01_AXI_wdata [31:0] $end
+$var reg 4 $" accelerator_i/smartconnect_0_M01_AXI_wstrb [3:0] $end
+$var reg 32 (" accelerator_i/axi_ahblite_bridge_0_m_ahb_haddr [31:0] $end
+$var reg 32 H" accelerator_i/axi_ahblite_bridge_0_m_ahb_hwdata [31:0] $end
+$var reg 1 h" accelerator_i/axi_ahblite_bridge_0_m_ahb_hwrite $end
+$var reg 1 i" accelerator_i/APU_0515_0_hreadyout $end
+$var reg 1 j" _TRIGGER $end
+$var reg 1 k" _WINDOW $end
+$var reg 1 l" _GAP $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b1000011110000000000111111111100 "
+b1000011110000000001111111111100 B
+b10100101101001010000111111111100 b
+b1111 $"
+b1000011110000000001111111111100 ("
+b10100101101001010000111111111100 H"
+0h"
+1i"
+0j"
+1k"
+0l"
+$end
+#512
+1j"
